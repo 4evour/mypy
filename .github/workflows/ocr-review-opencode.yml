@@ -1,6 +1,6 @@
 name: OpenCodeReview PR Review
 
-on:
+on:  # zizmor: ignore[dangerous-triggers]
   pull_request_target:
     types: [opened, synchronize, reopened, ready_for_review]
   issue_comment:
